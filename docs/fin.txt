@@ -1,0 +1,131 @@
+Aamu on iltaa viisaampi.|t:AAMU |t:VIISAUS <FEQ>
+Aamuhetki kullan kallis.|t:AAMU |t:KALLIS <PEQ>
+Aamusta päivä pisin on.|t:AAMU |t:TYÖ <PEQ>
+Aateluus velvoittaa.|t:VELVOLLISUUS <FEQ>
+Ahkeruus kovankin onnen voittaa.|t:AHKERUUS |t:TYÖ <FEQ>
+Ahneus kasaa, kuolema tasaa.|t:KUOLEMA <PEQ>
+Aika aikaa kutakin.|t:AIKA <FEQ>
+Aika on rahaa.|t:AIKA |t:RAHAA <FEQ>
+Aika parantaa haavat.|t:AIKA |t:PARANTAMINEN <FEQ>
+Aikaa on, elämää ei.|t:AIKA |t:VELVOLLISUUS <PEQ>
+Aina on oksan ottajia, kun on kuusen kaatajia.|t:HYÖTY <PEQ>
+Aina roiskuu, kun rapataan.|t:VOIMA <UNEQ>
+Aina se kotiolot voittaa.|t:KOTI <PEQ>
+Akka tieltä kääntyköön.|t:ROHKEUS <FEQ>
+Alku aina hankalaa, (lopussa kiitos seisoo). |t:ONGELMA |t:ONNELLISUUS <PEQ>
+Anna Antti ahvenia, Pekka pieniä kaloja.|t:TYÖ <PEQ>
+Ei haukkuva koira pure.|t:ONGELMA <UNEQ>
+Ei kaikki kultaa, mikä kiiltää.|t:KALLIS |t:KAUNEUS <FEQ>
+Ei kala miestä hae, jollei mies kalaa.|t:TYÖ <FEQ>
+Ei kukko käskien laula.|t:TOIVO <UNEQ>
+Ei köyhyys ole ilo, vaikka se välistä naurattaa.|t:NAURAA |t:KÖYHYYS <FEQ>
+Ei lahjahevosen suuhun katsota.|t:LAHJA |t:SEURAUS <FEQ>
+Ei lintukaan ylemmäksi lennä, kuin siivet kantavat.|t:TURHAMAISUUS <PEQ>
+Ei lysti ilman murhetta.|t:ONNELLISUUS |t:ONGELMA 
+Ei ole kaikki kotona, kun oma pää on poissa.|t:TYHMYYS
+Ei ole nahkan myömisestä, kun on karhu kaatamatta.|t:HYÖTY |t:TYÖ |t:LAISKUUS
+Ei ole niin pimeää kuin ennen lamppua.|t:ONGELMA
+Ei ole peliin vika, jos naama on vino.|t:KAUNEUS |t:RUMUUS
+Ei ole ruohikossa käytävää, jota ei olisi tallattu.|t:IHMINEN |t:VOIMA
+Ei ole työtä, josta ei makseta.|t:TYÖ
+Ei ole tästä maailmasta.|t:AINUTLAATUISUUS
+Ei omena kauas puusta putoa.|t:PERHE |t:SAMANLAISUUS
+Ei puu ensi lyönnillä kaadu.|t:VOIMA |t:TYÖ |t:AHKERUUS
+Ei puuta niin kuorestakaan.|t:AINUTLAATUISUUS
+Ei pyyssä kahden jakoa.|t:AINUTLAATUISUUS
+Ei rahaa, ei tanssia.|t:RAHAA |t:TYÖ |t:AHKERUUS
+Ei sanota sutta tulevan, ennen kuin se on kadulla.|t:TYÖ |t:TURHAMAISUUS
+Ei suuret sanat sunta halkaise.|t:TURHAMAISUUS |t:YLPEYS
+Ei syyhyttä saunaan.|t:UTELIAISUUS
+Ei taito taakkana ole.|t:TYÖ
+Ei tippa tapa.|t:KÄRSIVÄLLISYYS
+Ei tyhjä säkki pystyssä pysy.|t:HEIKKOUS
+Ei vanha koira istumaan opi.|t:VANHUUS |t:OPPIMINEN
+Ei vara venettä kaada.|t:SÄÄSTÖ
+Ei vierivä kivi sammaloidu.|t:LAISKUUS
+Ei yksi pääsky kesää tee.|t:TYÖ |t:AHKERUUS |t:KÄRSIVÄLLISYYS
+Ei ystävää ilman vikaa.|t:YSTÄVYYS
+Elämä ei ole pelkkää ruusuilla tanssimista.|t:ELÄMÄ
+Ennen kurki kuolee kuin suo sulaa.|t:AIKA |t:KUOLEMA
+Harjoitus tekee mestarin.|t:MESTARUUS
+Hedelmistään puu tunnetaan.|t:TYÖ
+Helmiä menee sioille.|t:TURHAMAISUUS
+Hiljaisuus on kultaa.|t:VAATIMATTOMUUS
+Hitaasti mutta varmasti.|t:VAATIMATTOMUUS
+Hullu niin kylpeä, että nahka liiheetä.|t:TYHMYYS
+Hulluja ei tarvitse kyntää eikä kylvää.|t:TYHMYYS
+Hunaja kielessä, myrkky mielessä.|t:IMARTELU
+Hyvä antaa vähästäänkin, paha ei anna paljostaankaan.|t:HYVYYS |t:PAHUUS
+Hyvä omatunto on paras päänalunen.|t:OMATUNTO
+Hyvä tekijä on hyvä keksijä.|t:VALHE |t:TYÖ
+Hädässä ystävä tunnetaan.|t:YSTÄVYYS |t:ONGELMA
+Hätä ei lue lakia.|t:TARVE |t:ONGELMA
+Ihminen on ihmiselle susi.|t:VIHA
+Joka kuuseen kurkottaa, se katajaan kapsahtaa.|t:VAROITUS
+Joka paljon saa, se enemmän tahtoo.|t:TYYTYVÄISYYS
+Joka toiselle kuoppaa kaivaa, se itse siihen lankeaa.|t:VALHE |t:SEURAUS
+Joka vanhoja muistaa, sitä tikulla silmään.|t:AIKA |t:VANHUUS
+Joka vuoren takana on, se kylän takanakin.|t:YHTEISKUNTA |t:TASA-ARVO
+Jokainen on oman onnensa seppä.|t:VASTUU |t:ONNI
+Jos et kylvä, niin et myös niitä.|t:AHKERUUS |t:SEURAUS
+Juonikas ystävä on kuin terä veitsessä.|t:YSTÄVYYS |t:PETTURUUS
+Järki ei tule vuosista vaan päästä.|t:VIISAUS |t:IKÄ
+Kaikki tiet vievät Roomaan.|t:YHTEENSOPIVUUS |t:ONNISTUMINEN
+Kaksi päätä makkaralla.|t:YHTEISTYÖ |t:RISTIRIITA
+Kesällä valmista, talvella nälkäistä.|t:VAROVELIYS |t:AIKA
+Kuin Ellun kanat.|t:SEKASOTKU |t:KAOS
+Kuin Herran kukkarossa.|t:KÖYHYYS |t:PUUTE
+Kuin hohtimet kaivoon.|t:TURHA TYÖ |t:HUKKA
+Kuin kaataisi vettä kaivoon.|t:TURHA TYÖ |t:HUKKA
+Kuin kaksi marjaa.|t:SAMANLAISUUS |t:YHTEENSOPIVUUS
+Kuin kala vedessä.|t:VIIKKYYS |t:MUKAVUUS
+Kuin kanan lento.|t:KANSSALASKU |t:EPÄTAITO
+Kuin koirat haukkuvat, karavaani kulkee.|t:PITKÄNÄKÖISYYS |t:MÄÄRÄTARKKUUS
+Kuin linnunmaitoa.|t:HARVINAISUUS |t:KALLIS
+Kuin manulle illallinen.|t:HUKKA |t:TURHA TYÖ
+Kuin mustalaisen hevosessa.|t:EPÄILETTÄVYYS |t:VAARA
+Kuin nälkäinen susi.|t:AHNEUS |t:KIIRE
+Kuin pihlajanmarjoista.|t:KARKEUS |t:VASTENMIELISYYS
+Kuin pukki kaalimaassa.|t:HAITTA |t:TÖRMÄYS
+Kuin pyy maailmanlopun edellä.|t:PELKO |t:JÄNNITYS
+Kuin pässiä narussa.|t:HÄMMENNYKSISSÄ |t:VASTUSTAMATON
+Kuin pöllö päivänvalossa.|t:HÄMMENNYKSISSÄ |t:VAARASSA
+Kuin pölähtänyt.|t:ÄKKIÄNESSÄ |t:YLLÄTYS
+Kuin saavista kaataen.|t:SUURI MÄÄRÄ |t:HELPPOUS
+Kuin salama kirkkaalta taivaalta.|t:YLLÄTYS |t:ÄKKIÄNEN
+Kuin sika säkissä.|t:EPÄVIIKKYYS |t:AHERRAUS
+Kuin silkkiä.|t:SILEYS |t:PEHMEYS
+Kuin takiainen.|t:VASTENMIELINEN |t:ÄRSYTTÄVÄ
+Kuin tervaan tarttunut.|t:TAKERTUVUUS |t:VAIVA
+Kuin tervaskanto.|t:HIDASASTEINEN
+Kuin tuppi tyhjää.|t:TYHJYYS |t:PUUTE
+Kuin tynnyri ämpäreitä.|t:SUURI MÄÄRÄ |t:TUOTTAVUUS
+Kuin uusi viha vanhaa.|t:VIHA |t:PERINTYMINEN
+Kuin varis mustana.|t:MUSTA |t:RUMUUS
+Kuin varis vankkurissa.|t:EPÄVIIKKYYS |t:AHERRAUS
+Kuin vesi hanhen selästä.|t:VAHINGONILO |t:YHTEENPURKUMA
+Kuin viinaa viisaalle.|t:HYÖDYLLISYYS |t:SOPIVUUS
+Kuin vilkkilässä kissoja.|t:SEKASOTKU |t:TAISTELU
+Kuin äiti lastaan.|t:RAKKAUUS |t:HOIVA
+Kuin öinen varas.|t:SALAILU |t:VAROVELIYS
+Kuin öljytty.|t:SUJUVUUS |t:HELPPOUS
+Kuka ystävänsä valitsee, se itseään arvostaa.|t:YSTÄVYYS |t:ITSETUNTO
+Kulta ei haise.|t:KERTOMINEN |t:ARVO
+Kun isäntä laiskistuu, niin renki venyttää jalkoja.|t:LAISKUUS |t:ESIMERKKI
+Kun kissa on poissa, hiiret hyppivät pöydällä.|t:VALVONTA |t:KURI
+Kun menee sutta pakoon, tulee karhu vastaan.|t:VAARA |t:PAHENTUMINEN
+Kun paha on pien, niin se on helppo karkoittaa.|t:ONGELMA |t:TOIMINTA
+Kuura kestää korkeintaan auringon nousuun.|t:OHIKSIOLO |t:HETKELLISYYS
+Kärsivällisyys on punainen kulta.|t:KÄRSIVÄLLISYYS |t:ARVO
+Liika hyvyys on tyhmyyttä.|t:HYVYYS |t:TYHMYYS
+Liika kohteliaisuus haisee.|t:IMARTELU |t:TEENNÄISYYS
+Oma maa mansikka, muu maa mustikka.|t:KOTI |t:KAIPUU
+Onnen päivät eivät ole pitkät.|t:ONNI |t:HETKELLISYYS
+Parempi pyy pivossa kuin kymmenen oksalla.|t:TYYTYVÄISYYS |t:VAROVELIYS
+Raha ratkaisee, vaikkei onnea tuo.|t:RAHA |t:ONNELLISUUS
+Sateen jälkeen tulee aurinko.|t:TOIVO |t:PARANEMINEN
+Tyhjä tynnyri kovaäänisempi.|t:TURHAMAISUUS |t:ÄÄNEKKYYS
+Tyhmä kun saapas, mutta ei ole edes pohjaa.|t:TYHMYYS |t:PUUTE
+Varallisuus on suurempi kuin viisaus.|t:RAHA |t:VIISAUS
+Vähän se viisas virkkoo, paljon se tyhmä tuhahtaa.|t:VIISAUS |t:TYHMYYS
+Älykkäälle riittää vihje, tyhmälle ei edes pamaus.|t:ÄLY |t:TYHMYYS
